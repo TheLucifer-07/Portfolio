@@ -20,7 +20,7 @@ export const leetcode = {
   name: "LeetCode", handle: "Chandu30_05_06", href: "https://leetcode.com/u/Chandu30_05_06/",
   contestRating: 1681, contestsAttended: 1, solved: 209,
   easy: { solved: 97, total: 983 }, medium: { solved: 91, total: 2168 }, hard: { solved: 21, total: 1005 },
-  activeDays: 103, maxStreak: 16, submissionsYear: 261, badges: ["50 Days Badge 2026","100 Days Badge 2026" ], javaSolved: 205,
+  activeDays: 103, maxStreak: 16, submissionsYear: 261, badges: ["100 Days Badge 2026" ], javaSolved: 205,
   earlier: { solved: 209, easy: 97, medium: 91, hard: 21, contests: 1, asOf: "27 Dec 2026" },
   verifiedOn: "27 Dec 2026", source: "Your profile screenshot (LeetCode blocks automated reads)",
 };
